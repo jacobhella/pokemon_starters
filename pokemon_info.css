@@ -1,0 +1,111 @@
+#pokemon-info {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(245, 245, 245, 0.6);
+    border-radius: 20px;
+    line-height: 2em;
+}
+
+#evolutions {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.evolution {
+    text-align: center;
+}
+
+.evolution img {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease;
+}
+
+.evolution img:hover {
+  animation: jump 0.6s ease;
+}
+
+@keyframes jump {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-20px); }
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+#general-info, #movesets, #starting-moveset {
+    margin-bottom: 40px;
+}
+
+.moves-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.move {
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #f5f5f5;
+    text-align: center;
+    min-width: 80px;
+    line-height: 1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.move:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.move.grass { background-color: #78C850; }
+.move.poison { background-color: #A040A0; }
+.move.fire { background-color: #F08030; }
+.move.water { background-color: #6890F0; }
+.move.normal { background-color: #A8A878; }
+
+#weaknesses {
+    margin-top: 20px;
+}
+
+.weakness-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.type {
+    font-size: 1em;
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #f5f5f5;
+    line-height: 1em;
+}
+
+.type.fire { background-color: #F08030; }
+.type.water { background-color: #6890F0; }
+.type.grass { background-color: #78C850; }
+.type.electric { background-color: #F8D030; color: #333; }
+.type.ice { background-color: #98D8D8; color: #333; }
+.type.flying { background-color: #A890F0; }
+.type.poison { background-color: #A040A0; }
+.type.psychic { background-color: #F85888; }
+.type.ground { background-color: #E0C068; color: #333; }
+.type.rock { background-color: #B8A038; color: #333; }
+
+#habitat {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+#fun-facts {
+    margin-top: 20px;
+}
