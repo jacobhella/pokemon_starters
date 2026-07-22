@@ -43,9 +43,11 @@ html {
         align-items: center;
     }
     
-    #logo-title img {
+    #logo-title img,
+    #logo-title svg {
         top:0;
-        transform:translate(-3%,5%);
+        left:0;
+        transform:translate(0,15%);
         position: relative;
         margin: 0;
     }

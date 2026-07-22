@@ -5,30 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokémon starters - Charmander</title>
+    <link rel="icon" type="image/svg+xml" href="../src/favicon.svg">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../pokemon_info.css">
     <link rel="stylesheet" href="../anchors_and_media.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <script src="../includes.js" defer></script>
 </head>
 
 <body>
-    <header> 
-        <div id="logo-title">
-            <a href="index.html">
-                <img src="../src/logo.png" alt="Pokémon Starter Icon">
-            </a>
-            <h1>Choose your starter!</h1>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="grasstype.html">Bulbasaur</a></li>
-                <li><a href="firetype.html">Charmander</a></li>
-                <li><a href="watertype.html">Squirtle</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div data-include="header"></div>
 
     <div id = "main">
         <div id="pokemon-info">
@@ -122,15 +110,7 @@
         </div>
     </div>
 
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2025 Choose Your Starter!</p>
-            <p>
-                Images and Pokémon data used from <a href="https://pokemondb.net/" target="_blank">Pokémon Database</a> and <a href="https://bulbapedia.bulbagarden.net/wiki/Main_Page" target="_blank">Bulbapedia</a>
-            </p>
-            <p> Created by <span lang="sv-se" id="my-name">Jacob Hellström</span></p>
-        </div>
-    </footer>
+    <div data-include="footer"></div>
 
 </body>
 
