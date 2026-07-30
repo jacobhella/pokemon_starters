@@ -1,18 +1,26 @@
-// Shared header/footer markup, injected on every page (see pages/*.html).
+// Shared header/footer markup, injected on every page (see index.html and */index.html).
 // Edit the content here to update it across the whole site.
+
+// Pages live at different depths (index.html at the root, the type pages one
+// folder down as e.g. firetype/index.html). Derive the path back to the site
+// root from how this script itself was referenced, so the links below work
+// no matter which depth includes it.
+const scriptSrc = document.currentScript.getAttribute("src");
+const rootPath = scriptSrc.replace(/includes\.js$/, "");
+
 const SITE_HEADER = `
 <header>
     <div id="logo-title">
-        <a href="index.html">
-            <img src="../src/favicon.svg" alt="Choose Your Starter logo">
+        <a href="${rootPath || "./"}">
+            <img src="${rootPath}src/favicon.svg" alt="Choose Your Starter logo">
         </a>
         <h1>Choose your starter!</h1>
     </div>
     <nav>
         <ul>
-            <li><a href="grasstype.html">Bulbasaur</a></li>
-            <li><a href="firetype.html">Charmander</a></li>
-            <li><a href="watertype.html">Squirtle</a></li>
+            <li><a href="${rootPath}grasstype/">Bulbasaur</a></li>
+            <li><a href="${rootPath}firetype/">Charmander</a></li>
+            <li><a href="${rootPath}watertype/">Squirtle</a></li>
         </ul>
     </nav>
 </header>
